@@ -4,7 +4,7 @@
 ### Cody Johnson
 ### Lindsay Cason
 ## **Project Summary**
-### Briefly summarize what your project is about.
+### This program utilizes GUI and GPIO programming to enable two users to engage in a beginner friendly chess game. Visual aids such as highlighted possible moves and instructions will be provided as well as a timer to control the length of the game.
 ## **Goals and Objectives**
 ### The goal of the project is to create a two player chess experience on the Raspberry Pi platform. The screen will be able to display the board as large as possible in the center with side bars to hold other important information (pieces lost, players' times, instructions, options, etc.). The game will be able to assist the players as well by lighting up all possible moves a selected piece can make to help newer players learn the game.
 ## **GPIO**
